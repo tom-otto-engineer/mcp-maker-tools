@@ -1,0 +1,20 @@
+{
+  "name": "mcp-maker-tools",
+  "version": "1.0.0",
+  "description": "Pre-launch checks for MCP server makers: README checker, server.json validator, tool description linter and install button generator.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://launchmcp.co/mcp-readme-checker",
+  "bin": { "mcp-maker-tools": "src/cli.ts" },
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["mcp", "model-context-protocol", "mcp-server", "server.json", "mcp-registry", "readme", "linter"],
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.2.0"
+  }
+}
